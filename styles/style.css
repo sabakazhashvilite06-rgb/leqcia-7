@@ -1,0 +1,111 @@
+*{
+	margin: 0px;
+	padding: 0px;
+}
+.sea{
+	width: 100%;
+	height: 100%;
+	position: relative;
+}
+.fish1{
+	position: absolute;
+	width: 80px;
+	height: 80px;
+	left: 10px;
+	top: 20px;
+	animation-name:swiming-1;
+	animation-duration: 15s;
+}
+@keyframes swiming-1{
+	0%{
+		margin-left: 10px;
+		margin-top: 0px;
+
+	}
+	100%{
+		margin-left: 1000px;
+		margin-top: 20px;
+	}
+}
+.Submarine{
+	position: absolute;
+	width: 100px;
+	height: 90px;
+	right: 10px;
+	top: 200px;
+	animation-name: swiming-2;
+	animation-duration: 20s;
+}
+@keyframes swiming-2{
+	0%{
+		margin-right: 10px;
+		margin-top: 200px;
+	}
+	100%{
+		margin-right: 1000px;
+		margin-top: 200px;
+
+	}
+}
+.rock{
+	width: 70px;
+	height: 70px;
+	position: absolute;
+	top: 10px;
+	left: 300px;
+	animation-name: drop;
+	animation-duration: 20s;
+}
+@keyframes drop{
+	0%{
+		margin-left: 300px;
+		margin-top: 10px;
+	}
+	100%{
+		margin-left: 300px;
+		margin-top: 600px;
+	}
+}
+.shark{
+	width: 30px;
+	height: 30px;
+	position: absolute;
+	left: 400px;
+	top: 400px;
+	animation-name: shark;
+	animation-duration:15s ;
+}
+
+
+@keyframes shark{
+	0%{
+	
+		width: 30px;
+		height: 30px;
+	}
+	100%{
+	
+		width: 100px;
+		height: 100px;
+	}
+}
+.diver{
+	width: 150px;
+	height: 55px;
+	object-fit: cover;
+	position: absolute;
+	right: 10px;
+	top: 200px;
+	animation-name: diver;
+	animation-duration: 30s;
+}
+@keyframes diver{
+	0%{
+		margin-right: 10px;
+		margin-top: 100px;
+	}
+	100%{
+		margin-right:1000px ;
+		margin-top: 100px;
+	}
+}
